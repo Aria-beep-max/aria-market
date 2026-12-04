@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:46:37",
+  "updated_at": "2026-12-04T14:28:53",
   "count": 80,
   "stocks": [
     {
@@ -23,8 +23,8 @@
       "vol_ratio": 0.59,
       "w52_high": 485.8,
       "w52_low": 274.8,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 24.37,
+      "mkt_cap": "1.95T",
       "day1_price": 370.61,
       "day1_change": -2.04,
       "day2_price": 378.32,
@@ -39,7 +39,7 @@
       "day6_change": -3.96,
       "day7_price": 363.6,
       "day7_change": 14.08,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "GOOGL",
@@ -62,8 +62,8 @@
       "vol_ratio": 0.7,
       "w52_high": 402.12,
       "w52_low": 265.29,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 15.13,
+      "mkt_cap": "3.59T",
       "day1_price": 291.63,
       "day1_change": -2.78,
       "day2_price": 299.98,
@@ -78,7 +78,7 @@
       "day6_change": -1.08,
       "day7_price": 282.1,
       "day7_change": 6.34,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "AAPL",
@@ -101,8 +101,8 @@
       "vol_ratio": 0.72,
       "w52_high": 358.54,
       "w52_low": 245.84,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 39.06,
+      "mkt_cap": "5.04T",
       "day1_price": 350.95,
       "day1_change": -0.07,
       "day2_price": 351.19,
@@ -117,7 +117,7 @@
       "day6_change": 1.43,
       "day7_price": 349.08,
       "day7_change": 1.9,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "NVDA",
@@ -140,8 +140,8 @@
       "vol_ratio": 1.01,
       "w52_high": 238.86,
       "w52_low": 125.33,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 16.17,
+      "mkt_cap": "3.64T",
       "day1_price": 151.72,
       "day1_change": -3.0,
       "day2_price": 156.42,
@@ -156,7 +156,7 @@
       "day6_change": -5.86,
       "day7_price": 164.79,
       "day7_change": 31.48,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "TSLA",
@@ -179,8 +179,8 @@
       "vol_ratio": 0.67,
       "w52_high": 489.88,
       "w52_low": 298.32,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 466.77,
+      "mkt_cap": "1.68T",
       "day1_price": 424.59,
       "day1_change": 0.03,
       "day2_price": 424.46,
@@ -195,7 +195,7 @@
       "day6_change": -0.2,
       "day7_price": 385.46,
       "day7_change": 11.46,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "PLTR",
@@ -218,8 +218,8 @@
       "vol_ratio": 0.64,
       "w52_high": 209.05,
       "w52_low": 107.27,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 119.59,
+      "mkt_cap": "438.0B",
       "day1_price": 183.84,
       "day1_change": 1.82,
       "day2_price": 180.55,
@@ -234,7 +234,7 @@
       "day6_change": 1.14,
       "day7_price": 159.36,
       "day7_change": 11.06,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "META",
@@ -257,8 +257,8 @@
       "vol_ratio": 0.52,
       "w52_high": 777.59,
       "w52_low": 524.82,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 21.41,
+      "mkt_cap": "1.60T",
       "day1_price": 646.3,
       "day1_change": -0.26,
       "day2_price": 647.97,
@@ -273,7 +273,7 @@
       "day6_change": -1.3,
       "day7_price": 597.6,
       "day7_change": 6.55,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "MSFT",
@@ -296,8 +296,8 @@
       "vol_ratio": 0.76,
       "w52_high": 554.73,
       "w52_low": 351.49,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 24.38,
+      "mkt_cap": "3.47T",
       "day1_price": 476.54,
       "day1_change": 0.23,
       "day2_price": 475.46,
@@ -312,7 +312,7 @@
       "day6_change": 0.74,
       "day7_price": 492.5,
       "day7_change": 1.65,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "INTC",
@@ -336,7 +336,7 @@
       "w52_high": 140.94,
       "w52_low": 36.05,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "335.2B",
       "day1_price": 60.5,
       "day1_change": -3.26,
       "day2_price": 62.54,
@@ -351,7 +351,7 @@
       "day6_change": -8.15,
       "day7_price": 59.66,
       "day7_change": 16.34,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "MU",
@@ -374,8 +374,8 @@
       "vol_ratio": 1.02,
       "w52_high": 1213.18,
       "w52_low": 225.26,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 10.24,
+      "mkt_cap": "863.8B",
       "day1_price": 719.51,
       "day1_change": -1.65,
       "day2_price": 731.58,
@@ -390,7 +390,7 @@
       "day6_change": -11.01,
       "day7_price": 707.7,
       "day7_change": 19.04,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "ASX",
@@ -413,8 +413,8 @@
       "vol_ratio": 0.87,
       "w52_high": 47.6,
       "w52_low": 14.6,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 34.32,
+      "mkt_cap": "78.8B",
       "day1_price": 33.96,
       "day1_change": -3.88,
       "day2_price": 35.33,
@@ -429,7 +429,7 @@
       "day6_change": -8.0,
       "day7_price": 31.88,
       "day7_change": 21.36,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "AMZN",
@@ -452,8 +452,8 @@
       "vol_ratio": 0.71,
       "w52_high": 284.02,
       "w52_low": 198.79,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 20.92,
+      "mkt_cap": "2.80T",
       "day1_price": 262.47,
       "day1_change": -0.0,
       "day2_price": 262.48,
@@ -468,7 +468,7 @@
       "day6_change": -1.21,
       "day7_price": 255.39,
       "day7_change": 3.47,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "LLY",
@@ -491,8 +491,8 @@
       "vol_ratio": 0.87,
       "w52_high": 1443.5,
       "w52_low": 847.5,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 45.15,
+      "mkt_cap": "1.24T",
       "day1_price": 1410.55,
       "day1_change": 2.44,
       "day2_price": 1376.94,
@@ -507,7 +507,7 @@
       "day6_change": 3.15,
       "day7_price": 1364.6,
       "day7_change": 1.3,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "ASML",
@@ -530,8 +530,8 @@
       "vol_ratio": 1.01,
       "w52_high": 1984.25,
       "w52_low": 1009.24,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 33.67,
+      "mkt_cap": "527.3B",
       "day1_price": 1311.45,
       "day1_change": -1.58,
       "day2_price": 1332.5,
@@ -546,7 +546,7 @@
       "day6_change": -3.45,
       "day7_price": 1383.78,
       "day7_change": 9.28,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "LRCX",
@@ -569,8 +569,8 @@
       "vol_ratio": 0.85,
       "w52_high": 432.18,
       "w52_low": 154.28,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 31.44,
+      "mkt_cap": "263.5B",
       "day1_price": 199.11,
       "day1_change": -3.72,
       "day2_price": 206.81,
@@ -585,46 +585,46 @@
       "day6_change": -6.48,
       "day7_price": 209.43,
       "day7_change": 14.46,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "current": 344.08,
-      "price_10d": 354.05,
-      "change_10d": -2.82,
-      "price_20d": 325.48,
-      "change_20d": 5.71,
-      "ma10": 322.95,
-      "ma10_5pct": 306.8,
+      "current": null,
+      "price_10d": null,
+      "change_10d": null,
+      "price_20d": null,
+      "change_20d": null,
+      "ma10": null,
+      "ma10_5pct": null,
       "status": "觀察中",
       "alert": "OBS",
-      "dist_ma10": 6.54,
-      "rsi": 44.0,
-      "day_high": 345.67,
-      "day_low": 337.81,
-      "vol_today": 16518900,
-      "vol_avg": 28026725,
-      "vol_ratio": 0.59,
-      "w52_high": 479.94,
-      "w52_low": 291.53,
+      "dist_ma10": null,
+      "rsi": null,
+      "day_high": null,
+      "day_low": null,
+      "vol_today": null,
+      "vol_avg": null,
+      "vol_ratio": null,
+      "w52_high": null,
+      "w52_low": null,
       "pe": null,
       "mkt_cap": null,
-      "day1_price": 340.36,
-      "day1_change": -0.44,
-      "day2_price": 341.86,
-      "day2_change": 5.41,
-      "day3_price": 324.3,
-      "day3_change": 3.83,
-      "day4_price": 312.34,
-      "day4_change": 3.82,
-      "day5_price": 300.86,
-      "day5_change": -0.07,
-      "day6_price": 301.08,
-      "day6_change": -3.98,
-      "day7_price": 313.55,
-      "day7_change": 3.0,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53",
+      "day1_price": null,
+      "day1_change": null,
+      "day2_price": null,
+      "day2_change": null,
+      "day3_price": null,
+      "day3_change": null,
+      "day4_price": null,
+      "day4_change": null,
+      "day5_price": null,
+      "day5_change": null,
+      "day6_price": null,
+      "day6_change": null,
+      "day7_price": null,
+      "day7_change": null
     },
     {
       "symbol": "GEV",
@@ -647,8 +647,8 @@
       "vol_ratio": 0.69,
       "w52_high": 1174.17,
       "w52_low": 612.7,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 22.09,
+      "mkt_cap": "222.7B",
       "day1_price": 819.28,
       "day1_change": 2.06,
       "day2_price": 802.72,
@@ -663,7 +663,7 @@
       "day6_change": -4.77,
       "day7_price": 756.71,
       "day7_change": 8.2,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "ETN",
@@ -686,8 +686,8 @@
       "vol_ratio": 0.63,
       "w52_high": 458.55,
       "w52_low": 311.33,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 35.18,
+      "mkt_cap": "138.3B",
       "day1_price": 352.11,
       "day1_change": 0.21,
       "day2_price": 351.36,
@@ -702,7 +702,7 @@
       "day6_change": -5.08,
       "day7_price": 336.34,
       "day7_change": 8.03,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "NEE",
@@ -725,8 +725,8 @@
       "vol_ratio": 0.74,
       "w52_high": 95.74,
       "w52_low": 74.94,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 15.75,
+      "mkt_cap": "183.4B",
       "day1_price": 87.47,
       "day1_change": 2.03,
       "day2_price": 85.73,
@@ -741,7 +741,7 @@
       "day6_change": 0.72,
       "day7_price": 83.36,
       "day7_change": 0.63,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "QQQ",
@@ -764,7 +764,7 @@
       "vol_ratio": 0.73,
       "w52_high": 759.66,
       "w52_low": 557.09,
-      "pe": null,
+      "pe": 25.25,
       "mkt_cap": null,
       "day1_price": 666.26,
       "day1_change": -0.56,
@@ -780,7 +780,7 @@
       "day6_change": -1.99,
       "day7_price": 651.03,
       "day7_change": 7.0,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "QLD",
@@ -803,7 +803,7 @@
       "vol_ratio": 0.7,
       "w52_high": 100.77,
       "w52_low": 57.11,
-      "pe": null,
+      "pe": 25.79,
       "mkt_cap": null,
       "day1_price": 75.11,
       "day1_change": -1.15,
@@ -819,7 +819,7 @@
       "day6_change": -3.95,
       "day7_price": 71.91,
       "day7_change": 13.21,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "VOO",
@@ -842,7 +842,7 @@
       "vol_ratio": 0.65,
       "w52_high": 716.2,
       "w52_low": 577.76,
-      "pe": null,
+      "pe": 22.95,
       "mkt_cap": null,
       "day1_price": 679.17,
       "day1_change": -0.02,
@@ -858,7 +858,7 @@
       "day6_change": -0.48,
       "day7_price": 663.91,
       "day7_change": 4.46,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "SSO",
@@ -881,7 +881,7 @@
       "vol_ratio": 0.51,
       "w52_high": 72.4,
       "w52_low": 48.88,
-      "pe": null,
+      "pe": 22.6,
       "mkt_cap": null,
       "day1_price": 63.87,
       "day1_change": -0.09,
@@ -897,7 +897,7 @@
       "day6_change": -0.98,
       "day7_price": 61.15,
       "day7_change": 9.1,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "LEU",
@@ -920,8 +920,8 @@
       "vol_ratio": 0.9,
       "w52_high": 337.76,
       "w52_low": 81.43,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 26.99,
+      "mkt_cap": "1.9B",
       "day1_price": 88.3,
       "day1_change": -3.73,
       "day2_price": 91.72,
@@ -936,7 +936,7 @@
       "day6_change": -3.19,
       "day7_price": 86.81,
       "day7_change": 6.61,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "ORCL",
@@ -959,8 +959,8 @@
       "vol_ratio": 0.74,
       "w52_high": 246.38,
       "w52_low": 101.19,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 16.88,
+      "mkt_cap": "335.7B",
       "day1_price": 107.19,
       "day1_change": -1.87,
       "day2_price": 109.23,
@@ -975,7 +975,7 @@
       "day6_change": -3.68,
       "day7_price": 113.68,
       "day7_change": 12.34,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "USAR",
@@ -999,7 +999,7 @@
       "w52_high": 30.7,
       "w52_low": 6.27,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "3.0B",
       "day1_price": 8.14,
       "day1_change": 11.66,
       "day2_price": 7.29,
@@ -1014,7 +1014,7 @@
       "day6_change": -4.84,
       "day7_price": 7.02,
       "day7_change": 11.96,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "UUUU",
@@ -1038,7 +1038,7 @@
       "w52_high": 27.72,
       "w52_low": 4.96,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "1.7B",
       "day1_price": 6.44,
       "day1_change": 1.26,
       "day2_price": 6.36,
@@ -1053,7 +1053,7 @@
       "day6_change": -1.72,
       "day7_price": 5.22,
       "day7_change": 5.24,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "GLD",
@@ -1092,7 +1092,7 @@
       "day6_change": -2.27,
       "day7_price": 333.02,
       "day7_change": 3.14,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "B",
@@ -1115,8 +1115,8 @@
       "vol_ratio": 1.05,
       "w52_high": 51.87,
       "w52_low": 31.39,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 9.28,
+      "mkt_cap": "60.3B",
       "day1_price": 36.31,
       "day1_change": 1.14,
       "day2_price": 35.9,
@@ -1131,7 +1131,7 @@
       "day6_change": -1.01,
       "day7_price": 33.76,
       "day7_change": 7.55,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "AEM",
@@ -1154,8 +1154,8 @@
       "vol_ratio": 1.06,
       "w52_high": 250.35,
       "w52_low": 135.68,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 14.21,
+      "mkt_cap": "90.4B",
       "day1_price": 174.39,
       "day1_change": 2.82,
       "day2_price": 169.61,
@@ -1170,7 +1170,7 @@
       "day6_change": -2.03,
       "day7_price": 159.28,
       "day7_change": 5.55,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "COHR",
@@ -1193,8 +1193,8 @@
       "vol_ratio": 0.64,
       "w52_high": 426.89,
       "w52_low": 169.76,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 55.91,
+      "mkt_cap": "53.2B",
       "day1_price": 260.64,
       "day1_change": -1.96,
       "day2_price": 265.86,
@@ -1209,7 +1209,7 @@
       "day6_change": -9.07,
       "day7_price": 215.81,
       "day7_change": 15.27,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "LITE",
@@ -1233,7 +1233,7 @@
       "w52_high": 1133.4,
       "w52_low": 316.15,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "55.6B",
       "day1_price": 587.32,
       "day1_change": 1.2,
       "day2_price": 580.35,
@@ -1248,7 +1248,7 @@
       "day6_change": -10.52,
       "day7_price": 544.38,
       "day7_change": 18.2,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "APLD",
@@ -1272,7 +1272,7 @@
       "w52_high": 49.65,
       "w52_low": 11.49,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "4.9B",
       "day1_price": 15.69,
       "day1_change": 2.62,
       "day2_price": 15.29,
@@ -1287,7 +1287,7 @@
       "day6_change": -11.58,
       "day7_price": 13.82,
       "day7_change": 20.28,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "CRWD",
@@ -1310,8 +1310,8 @@
       "vol_ratio": 1.99,
       "w52_high": 278.86,
       "w52_low": 87.56,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 2263.5,
+      "mkt_cap": "279.9B",
       "day1_price": 239.25,
       "day1_change": 2.7,
       "day2_price": 232.97,
@@ -1326,7 +1326,7 @@
       "day6_change": 0.9,
       "day7_price": 208.97,
       "day7_change": -8.92,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "IONQ",
@@ -1349,8 +1349,8 @@
       "vol_ratio": 3.29,
       "w52_high": 72.07,
       "w52_low": 20.72,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 20.02,
+      "mkt_cap": "16.0B",
       "day1_price": 28.79,
       "day1_change": 3.23,
       "day2_price": 27.89,
@@ -1365,7 +1365,7 @@
       "day6_change": -4.03,
       "day7_price": 23.34,
       "day7_change": 12.64,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "AMD",
@@ -1388,8 +1388,8 @@
       "vol_ratio": 0.77,
       "w52_high": 649.42,
       "w52_low": 190.95,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 104.79,
+      "mkt_cap": "811.7B",
       "day1_price": 457.75,
       "day1_change": -1.28,
       "day2_price": 463.7,
@@ -1404,7 +1404,7 @@
       "day6_change": -8.86,
       "day7_price": 453.46,
       "day7_change": 6.85,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "OKLO",
@@ -1428,7 +1428,7 @@
       "w52_high": 111.65,
       "w52_low": 19.2,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "4.4B",
       "day1_price": 22.68,
       "day1_change": -1.65,
       "day2_price": 23.06,
@@ -1443,7 +1443,7 @@
       "day6_change": -7.56,
       "day7_price": 20.77,
       "day7_change": 4.63,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "SNOW",
@@ -1467,7 +1467,7 @@
       "w52_high": 368.89,
       "w52_low": 121.11,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "100.1B",
       "day1_price": 298.75,
       "day1_change": -0.32,
       "day2_price": 299.72,
@@ -1482,7 +1482,7 @@
       "day6_change": -0.07,
       "day7_price": 271.27,
       "day7_change": 6.46,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "VRT",
@@ -1505,8 +1505,8 @@
       "vol_ratio": 0.56,
       "w52_high": 375.86,
       "w52_low": 149.65,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 38.42,
+      "mkt_cap": "79.1B",
       "day1_price": 202.97,
       "day1_change": 0.16,
       "day2_price": 202.65,
@@ -1521,7 +1521,7 @@
       "day6_change": -6.67,
       "day7_price": 186.25,
       "day7_change": 12.1,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "NBIS",
@@ -1545,7 +1545,7 @@
       "w52_high": 286.69,
       "w52_low": 73.87,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "33.6B",
       "day1_price": 102.32,
       "day1_change": -1.27,
       "day2_price": 103.64,
@@ -1560,7 +1560,7 @@
       "day6_change": -10.73,
       "day7_price": 97.8,
       "day7_change": 20.28,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "UNH",
@@ -1583,8 +1583,8 @@
       "vol_ratio": 0.99,
       "w52_high": 433.68,
       "w52_low": 255.97,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 20.72,
+      "mkt_cap": "325.2B",
       "day1_price": 359.25,
       "day1_change": 2.47,
       "day2_price": 350.6,
@@ -1599,7 +1599,7 @@
       "day6_change": 1.73,
       "day7_price": 336.08,
       "day7_change": -1.11,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "NFLX",
@@ -1622,8 +1622,8 @@
       "vol_ratio": 0.77,
       "w52_high": 107.79,
       "w52_low": 56.73,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 17.28,
+      "mkt_cap": "245.5B",
       "day1_price": 60.2,
       "day1_change": -1.34,
       "day2_price": 61.02,
@@ -1638,7 +1638,7 @@
       "day6_change": 1.33,
       "day7_price": 58.1,
       "day7_change": 2.41,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "CRWV",
@@ -1662,7 +1662,7 @@
       "w52_high": 137.98,
       "w52_low": 39.51,
       "pe": null,
-      "mkt_cap": null,
+      "mkt_cap": "30.4B",
       "day1_price": 52.11,
       "day1_change": 2.12,
       "day2_price": 51.03,
@@ -1677,7 +1677,7 @@
       "day6_change": -11.86,
       "day7_price": 48.33,
       "day7_change": 22.32,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "MRVL",
@@ -1700,8 +1700,8 @@
       "vol_ratio": 1.17,
       "w52_high": 316.28,
       "w52_low": 73.66,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 50.14,
+      "mkt_cap": "145.3B",
       "day1_price": 153.92,
       "day1_change": 0.16,
       "day2_price": 153.67,
@@ -1716,7 +1716,7 @@
       "day6_change": -9.1,
       "day7_price": 144.74,
       "day7_change": 18.37,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2330.TW",
@@ -1739,8 +1739,8 @@
       "vol_ratio": 0.75,
       "w52_high": 2585.0,
       "w52_low": 1417.38,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 22.64,
+      "mkt_cap": "58.61T",
       "day1_price": 2315.0,
       "day1_change": 0.22,
       "day2_price": 2310.0,
@@ -1755,7 +1755,7 @@
       "day6_change": -0.23,
       "day7_price": 2150.0,
       "day7_change": -3.59,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3711.TW",
@@ -1778,8 +1778,8 @@
       "vol_ratio": 1.06,
       "w52_high": 762.0,
       "w52_low": 219.99,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 35.26,
+      "mkt_cap": "2.56T",
       "day1_price": 588.0,
       "day1_change": 4.26,
       "day2_price": 564.0,
@@ -1794,7 +1794,7 @@
       "day6_change": 4.71,
       "day7_price": 488.0,
       "day7_change": -7.92,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "6285.TW",
@@ -1817,8 +1817,8 @@
       "vol_ratio": 0.96,
       "w52_high": 313.71,
       "w52_low": 97.36,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 16.25,
+      "mkt_cap": "100.1B",
       "day1_price": 220.5,
       "day1_change": 5.76,
       "day2_price": 208.5,
@@ -1833,7 +1833,7 @@
       "day6_change": 9.97,
       "day7_price": 175.5,
       "day7_change": -9.77,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "0050.TW",
@@ -1856,7 +1856,7 @@
       "vol_ratio": 0.43,
       "w52_high": 116.5,
       "w52_low": 60.67,
-      "pe": null,
+      "pe": 25.21,
       "mkt_cap": null,
       "day1_price": 99.2,
       "day1_change": 1.95,
@@ -1872,7 +1872,7 @@
       "day6_change": 2.82,
       "day7_price": 90.3,
       "day7_change": -5.64,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "00631L.TW",
@@ -1895,7 +1895,7 @@
       "vol_ratio": 0.92,
       "w52_high": 41.89,
       "w52_low": 14.95,
-      "pe": null,
+      "pe": 20.35,
       "mkt_cap": null,
       "day1_price": 29.02,
       "day1_change": 3.87,
@@ -1911,7 +1911,7 @@
       "day6_change": 7.23,
       "day7_price": 23.78,
       "day7_change": -11.93,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "00675L.TW",
@@ -1950,7 +1950,7 @@
       "day6_change": 7.93,
       "day7_price": 198.7,
       "day7_change": -12.33,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "00662.TW",
@@ -1973,7 +1973,7 @@
       "vol_ratio": 1.05,
       "w52_high": 127.35,
       "w52_low": 21.84,
-      "pe": null,
+      "pe": 5.21,
       "mkt_cap": null,
       "day1_price": 23.25,
       "day1_change": 1.0,
@@ -1989,7 +1989,7 @@
       "day6_change": 1.88,
       "day7_price": 21.86,
       "day7_change": -3.49,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "00924.TW",
@@ -2012,7 +2012,7 @@
       "vol_ratio": 1.59,
       "w52_high": 34.66,
       "w52_low": 26.39,
-      "pe": null,
+      "pe": 24.37,
       "mkt_cap": null,
       "day1_price": 31.76,
       "day1_change": 0.38,
@@ -2028,7 +2028,7 @@
       "day6_change": 1.35,
       "day7_price": 30.36,
       "day7_change": -2.69,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "00935.TW",
@@ -2051,7 +2051,7 @@
       "vol_ratio": 0.57,
       "w52_high": 63.55,
       "w52_low": 26.82,
-      "pe": null,
+      "pe": 29.74,
       "mkt_cap": null,
       "day1_price": 49.66,
       "day1_change": 3.76,
@@ -2067,7 +2067,7 @@
       "day6_change": 4.3,
       "day7_price": 43.26,
       "day7_change": -6.85,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2327.TW",
@@ -2090,8 +2090,8 @@
       "vol_ratio": 0.94,
       "w52_high": 1140.0,
       "w52_low": 216.45,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 21.03,
+      "mkt_cap": "790.8B",
       "day1_price": 399.5,
       "day1_change": 6.82,
       "day2_price": 374.0,
@@ -2106,7 +2106,7 @@
       "day6_change": 9.87,
       "day7_price": 309.0,
       "day7_change": -9.38,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2377.TW",
@@ -2129,8 +2129,8 @@
       "vol_ratio": 0.84,
       "w52_high": 168.5,
       "w52_low": 82.56,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 8.46,
+      "mkt_cap": "106.0B",
       "day1_price": 131.5,
       "day1_change": 3.14,
       "day2_price": 127.5,
@@ -2145,7 +2145,7 @@
       "day6_change": 3.63,
       "day7_price": 124.0,
       "day7_change": -6.77,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2308.TW",
@@ -2168,8 +2168,8 @@
       "vol_ratio": 1.49,
       "w52_high": 2506.89,
       "w52_low": 885.37,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 36.1,
+      "mkt_cap": "3.12T",
       "day1_price": 1235.0,
       "day1_change": 9.78,
       "day2_price": 1125.0,
@@ -2184,7 +2184,7 @@
       "day6_change": 6.16,
       "day7_price": 1055.0,
       "day7_change": -2.76,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2357.TW",
@@ -2207,8 +2207,8 @@
       "vol_ratio": 0.79,
       "w52_high": 1025.0,
       "w52_low": 466.24,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 9.68,
+      "mkt_cap": "592.7B",
       "day1_price": 818.0,
       "day1_change": 1.49,
       "day2_price": 806.0,
@@ -2223,7 +2223,7 @@
       "day6_change": 3.9,
       "day7_price": 769.0,
       "day7_change": -6.33,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3413.TW",
@@ -2246,8 +2246,8 @@
       "vol_ratio": 0.58,
       "w52_high": 382.0,
       "w52_low": 211.0,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 11.3,
+      "mkt_cap": "26.6B",
       "day1_price": 244.5,
       "day1_change": 2.3,
       "day2_price": 239.0,
@@ -2262,7 +2262,7 @@
       "day6_change": 4.94,
       "day7_price": 222.5,
       "day7_change": -9.18,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "8996.TW",
@@ -2285,8 +2285,8 @@
       "vol_ratio": 1.97,
       "w52_high": 1720.0,
       "w52_low": 475.42,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 66.92,
+      "mkt_cap": "121.5B",
       "day1_price": 1340.0,
       "day1_change": 9.84,
       "day2_price": 1220.0,
@@ -2301,7 +2301,7 @@
       "day6_change": 9.89,
       "day7_price": 870.0,
       "day7_change": -7.74,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "7769.TW",
@@ -2324,8 +2324,8 @@
       "vol_ratio": 1.04,
       "w52_high": 8156.27,
       "w52_low": 2890.0,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 27.51,
+      "mkt_cap": "607.0B",
       "day1_price": 3590.0,
       "day1_change": 6.21,
       "day2_price": 3380.0,
@@ -2340,46 +2340,46 @@
       "day6_change": 2.77,
       "day7_price": 3065.0,
       "day7_change": -4.22,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2301.TW",
       "name": "光寶科",
-      "current": null,
-      "price_10d": null,
-      "change_10d": null,
-      "price_20d": null,
-      "change_20d": null,
-      "ma10": null,
-      "ma10_5pct": null,
+      "current": 218.0,
+      "price_10d": 175.5,
+      "change_10d": 24.22,
+      "price_20d": 198.0,
+      "change_20d": 10.1,
+      "ma10": 205.55,
+      "ma10_5pct": 195.27,
       "status": "觀察中",
       "alert": "OBS",
-      "dist_ma10": null,
-      "rsi": null,
-      "day_high": null,
-      "day_low": null,
-      "vol_today": null,
-      "vol_avg": null,
-      "vol_ratio": null,
-      "w52_high": null,
-      "w52_low": null,
-      "pe": null,
-      "mkt_cap": null,
-      "updated_at": "2026-12-04T10:46:37",
-      "day1_price": null,
-      "day1_change": null,
-      "day2_price": null,
-      "day2_change": null,
-      "day3_price": null,
-      "day3_change": null,
-      "day4_price": null,
-      "day4_change": null,
-      "day5_price": null,
-      "day5_change": null,
-      "day6_price": null,
-      "day6_change": null,
-      "day7_price": null,
-      "day7_change": null
+      "dist_ma10": 6.06,
+      "rsi": 51.6,
+      "day_high": 233.5,
+      "day_low": 217.5,
+      "vol_today": 21283920,
+      "vol_avg": 16666247,
+      "vol_ratio": 1.28,
+      "w52_high": 317.5,
+      "w52_low": 139.22,
+      "pe": 22.43,
+      "mkt_cap": "494.8B",
+      "day1_price": 230.0,
+      "day1_change": 9.79,
+      "day2_price": 209.5,
+      "day2_change": -2.56,
+      "day3_price": 215.0,
+      "day3_change": 2.14,
+      "day4_price": 210.5,
+      "day4_change": 7.67,
+      "day5_price": 195.5,
+      "day5_change": -1.51,
+      "day6_price": 198.5,
+      "day6_change": 5.03,
+      "day7_price": 189.0,
+      "day7_change": -7.35,
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "4958.TW",
@@ -2402,8 +2402,8 @@
       "vol_ratio": 0.66,
       "w52_high": 646.0,
       "w52_low": 136.57,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 36.79,
+      "mkt_cap": "460.4B",
       "day1_price": 425.0,
       "day1_change": 4.17,
       "day2_price": 408.0,
@@ -2418,7 +2418,7 @@
       "day6_change": 8.22,
       "day7_price": 328.5,
       "day7_change": -9.88,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2383.TW",
@@ -2441,8 +2441,8 @@
       "vol_ratio": 1.49,
       "w52_high": 6321.14,
       "w52_low": 1418.52,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 46.61,
+      "mkt_cap": "1.60T",
       "day1_price": 4595.0,
       "day1_change": 9.93,
       "day2_price": 4180.0,
@@ -2457,7 +2457,7 @@
       "day6_change": 9.09,
       "day7_price": 3355.0,
       "day7_change": -1.18,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2404.TW",
@@ -2480,8 +2480,8 @@
       "vol_ratio": 0.82,
       "w52_high": 1341.89,
       "w52_low": 768.32,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 13.21,
+      "mkt_cap": "184.2B",
       "day1_price": 1010.0,
       "day1_change": 4.55,
       "day2_price": 966.0,
@@ -2496,7 +2496,7 @@
       "day6_change": 4.0,
       "day7_price": 875.0,
       "day7_change": -6.52,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2408.TW",
@@ -2519,8 +2519,8 @@
       "vol_ratio": 0.99,
       "w52_high": 543.0,
       "w52_low": 150.52,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 6.85,
+      "mkt_cap": "1.24T",
       "day1_price": 369.0,
       "day1_change": 3.22,
       "day2_price": 357.5,
@@ -2535,7 +2535,7 @@
       "day6_change": 9.87,
       "day7_price": 278.5,
       "day7_change": -9.87,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3037.TW",
@@ -2558,8 +2558,8 @@
       "vol_ratio": 1.45,
       "w52_high": 1325.0,
       "w52_low": 198.09,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 37.61,
+      "mkt_cap": "1.29T",
       "day1_price": 826.0,
       "day1_change": 8.83,
       "day2_price": 759.0,
@@ -2574,7 +2574,7 @@
       "day6_change": 9.91,
       "day7_price": 585.0,
       "day7_change": -4.57,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2313.TW",
@@ -2597,8 +2597,8 @@
       "vol_ratio": 0.4,
       "w52_high": 295.55,
       "w52_low": 82.18,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 32.29,
+      "mkt_cap": "267.7B",
       "day1_price": 235.5,
       "day1_change": 4.2,
       "day2_price": 226.0,
@@ -2613,7 +2613,7 @@
       "day6_change": 9.8,
       "day7_price": 153.0,
       "day7_change": -9.73,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "2912.TW",
@@ -2636,8 +2636,8 @@
       "vol_ratio": 0.6,
       "w52_high": 236.81,
       "w52_low": 198.79,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 17.77,
+      "mkt_cap": "209.0B",
       "day1_price": 204.5,
       "day1_change": 0.99,
       "day2_price": 202.5,
@@ -2652,7 +2652,7 @@
       "day6_change": 0.24,
       "day7_price": 207.0,
       "day7_change": 0.0,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "006208.TW",
@@ -2675,7 +2675,7 @@
       "vol_ratio": 0.57,
       "w52_high": 261.23,
       "w52_low": 136.48,
-      "pe": null,
+      "pe": 24.84,
       "mkt_cap": null,
       "day1_price": 223.25,
       "day1_change": 1.71,
@@ -2691,7 +2691,7 @@
       "day6_change": 2.76,
       "day7_price": 203.15,
       "day7_change": -5.56,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3481.TW",
@@ -2714,8 +2714,8 @@
       "vol_ratio": 0.78,
       "w52_high": 70.9,
       "w52_low": 12.12,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 19.86,
+      "mkt_cap": "285.6B",
       "day1_price": 37.0,
       "day1_change": 3.93,
       "day2_price": 35.6,
@@ -2730,7 +2730,7 @@
       "day6_change": 7.36,
       "day7_price": 30.55,
       "day7_change": -8.12,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3211.TWO",
@@ -2753,8 +2753,8 @@
       "vol_ratio": 0.91,
       "w52_high": 457.5,
       "w52_low": 171.0,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 24.57,
+      "mkt_cap": "31.3B",
       "day1_price": 209.5,
       "day1_change": 5.81,
       "day2_price": 198.0,
@@ -2769,7 +2769,7 @@
       "day6_change": 6.55,
       "day7_price": 175.5,
       "day7_change": -7.39,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "8299.TWO",
@@ -2792,8 +2792,8 @@
       "vol_ratio": 0.6,
       "w52_high": 2859.12,
       "w52_low": 1016.87,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 5.33,
+      "mkt_cap": "386.2B",
       "day1_price": 1835.0,
       "day1_change": 3.67,
       "day2_price": 1770.0,
@@ -2808,7 +2808,7 @@
       "day6_change": 9.76,
       "day7_price": 1485.0,
       "day7_change": -6.9,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3680.TWO",
@@ -2831,8 +2831,8 @@
       "vol_ratio": 0.74,
       "w52_high": 596.75,
       "w52_low": 299.5,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 21.34,
+      "mkt_cap": "37.5B",
       "day1_price": 402.0,
       "day1_change": 4.69,
       "day2_price": 384.0,
@@ -2847,7 +2847,7 @@
       "day6_change": 4.77,
       "day7_price": 335.5,
       "day7_change": -7.19,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "5274.TWO",
@@ -2870,8 +2870,8 @@
       "vol_ratio": 2.48,
       "w52_high": 20905.0,
       "w52_low": 5827.67,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 78.24,
+      "mkt_cap": "503.5B",
       "day1_price": 11525.0,
       "day1_change": 3.22,
       "day2_price": 11165.0,
@@ -2886,7 +2886,7 @@
       "day6_change": 6.65,
       "day7_price": 8795.0,
       "day7_change": -3.77,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "4979.TWO",
@@ -2909,8 +2909,8 @@
       "vol_ratio": 3.62,
       "w52_high": 714.31,
       "w52_low": 234.29,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 49.85,
+      "mkt_cap": "48.3B",
       "day1_price": 334.0,
       "day1_change": 9.87,
       "day2_price": 304.0,
@@ -2925,7 +2925,7 @@
       "day6_change": 5.88,
       "day7_price": 263.5,
       "day7_change": -6.06,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "1785.TWO",
@@ -2948,8 +2948,8 @@
       "vol_ratio": 0.52,
       "w52_high": 181.94,
       "w52_low": 56.06,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 9.64,
+      "mkt_cap": "48.9B",
       "day1_price": 85.2,
       "day1_change": 1.79,
       "day2_price": 83.7,
@@ -2964,7 +2964,7 @@
       "day6_change": 6.23,
       "day7_price": 75.4,
       "day7_change": -8.72,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "5347.TWO",
@@ -2987,8 +2987,8 @@
       "vol_ratio": 0.78,
       "w52_high": 214.91,
       "w52_low": 88.7,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 22.7,
+      "mkt_cap": "232.0B",
       "day1_price": 127.0,
       "day1_change": 2.42,
       "day2_price": 124.0,
@@ -3003,7 +3003,7 @@
       "day6_change": 2.58,
       "day7_price": 116.5,
       "day7_change": -3.72,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "3293.TWO",
@@ -3026,8 +3026,8 @@
       "vol_ratio": 1.12,
       "w52_high": 818.0,
       "w52_low": 638.68,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 17.49,
+      "mkt_cap": "225.7B",
       "day1_price": 816.0,
       "day1_change": -0.12,
       "day2_price": 817.0,
@@ -3042,7 +3042,7 @@
       "day6_change": 1.16,
       "day7_price": 775.0,
       "day7_change": -1.4,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "4541.TWO",
@@ -3065,8 +3065,8 @@
       "vol_ratio": 0.49,
       "w52_high": 75.7,
       "w52_low": 38.96,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 10.84,
+      "mkt_cap": "3.2B",
       "day1_price": 44.7,
       "day1_change": 3.35,
       "day2_price": 43.25,
@@ -3081,7 +3081,7 @@
       "day6_change": 4.86,
       "day7_price": 40.15,
       "day7_change": -7.7,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     },
     {
       "symbol": "4931.TWO",
@@ -3104,8 +3104,8 @@
       "vol_ratio": 1.79,
       "w52_high": 280.0,
       "w52_low": 119.22,
-      "pe": null,
-      "mkt_cap": null,
+      "pe": 19.72,
+      "mkt_cap": "10.3B",
       "day1_price": 163.5,
       "day1_change": 9.73,
       "day2_price": 149.0,
@@ -3120,7 +3120,7 @@
       "day6_change": 9.69,
       "day7_price": 129.0,
       "day7_change": -8.51,
-      "updated_at": "2026-12-04T10:46:37"
+      "updated_at": "2026-12-04T14:28:53"
     }
   ]
 }
